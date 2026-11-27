@@ -1,1 +1,1 @@
-# Kingai
+# 24jam
